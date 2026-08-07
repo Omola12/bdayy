@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dear Dad - Happy Birthday</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: #0b0a08;
+            background-image: radial-gradient(circle at 30% 20%, #1a1610, #050505);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+        }
+
+        .card {
+            max-width: 780px;
+            width: 100%;
+            background: #12100e;
+            border: 2px solid #d4af37;
+            border-radius: 40px;
+            padding: 55px 45px 45px;
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.12), inset 0 0 60px rgba(212, 175, 55, 0.03);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .gold {
+            color: #d4af37;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+        }
+
+        h1 {
+            font-size: 4.8rem;
+            letter-spacing: 12px;
+            font-weight: 400;
+            margin-bottom: 5px;
+            color: #d4af37;
+        }
+
+        .subhead {
+            font-size: 1.2rem;
+            color: #b8952e;
+            border-top: 1px solid rgba(212, 175, 55, 0.25);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+            display: inline-block;
+            padding: 8px 35px;
+            letter-spacing: 6px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            text-transform: uppercase;
+        }
+
+        .divider {
+            width: 60px;
+            height: 2px;
+            background: rgba(212, 175, 55, 0.3);
+            margin: 0 auto 25px auto;
+        }
+
+        .message {
+            font-size: 1.2rem;
+            line-height: 2.1;
+            color: #e6ddd0;
+            background: rgba(212, 175, 55, 0.04);
+            padding: 35px 30px;
+            border-radius: 30px;
+            border-left: 2px solid rgba(212, 175, 55, 0.25);
+            border-right: 2px solid rgba(212, 175, 55, 0.25);
+            margin: 10px 0 30px 0;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+
+        .message .signoff {
+            display: block;
+            margin-top: 22px;
+            font-style: normal;
+            color: #d4af37;
+            font-weight: 400;
+            letter-spacing: 4px;
+            font-size: 1.1rem;
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            color: #5a4d2b;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            border-top: 1px solid rgba(212, 175, 55, 0.08);
+            padding-top: 20px;
+        }
+
+        .decorative-star {
+            color: #d4af37;
+            opacity: 0.3;
+            font-size: 1.2rem;
+            letter-spacing: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Simple animation - subtle glow */
+        @keyframes gentlePulse {
+            0% { opacity: 0.8; }
+            50% { opacity: 1; }
+            100% { opacity: 0.8; }
+        }
+
+        h1 {
+            animation: gentlePulse 4s ease-in-out infinite;
+        }
+
+        @media (max-width: 550px) {
+            h1 {
+                font-size: 3.2rem;
+                letter-spacing: 6px;
+            }
+            .card {
+                padding: 35px 20px 30px;
+            }
+            .message {
+                font-size: 1rem;
+                padding: 25px 18px;
+                line-height: 1.9;
+            }
+            .subhead {
+                font-size: 0.9rem;
+                padding: 6px 20px;
+                letter-spacing: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <!-- Decorative stars -->
+        <div class="decorative-star">✦ ✦ ✦</div>
+
+        <!-- Title -->
+        <h1 class="gold">Dear Dad</h1>
+        <div class="subhead gold">Happy Birthday</div>
+
+        <div class="divider"></div>
+
+        <!-- Love-filled Message -->
+        <div class="message">
+            ✦
+            <br /><br />
+            To the man who taught me how to ride a bike, how to laugh at my own mistakes,
+            and how to stand tall even when the world feels heavy —
+            <br /><br />
+            Thank you for every sacrifice, every late-night talk, every bad joke that still makes me smile,
+            and every quiet moment of strength that I'm only now beginning to understand.
+            <br /><br />
+            You've given me roots to grow and wings to fly.
+            And on this day, I just want you to know —
+            <br /><br />
+            You are loved beyond measure. You are appreciated more than you'll ever know.
+            And I am so, so proud to be your child.
+            <br /><br />
+            Happy Birthday, Dad.
+            <br /><br />
+            ✦
+            <span class="signoff">— With all my love, forever & always</span>
+        </div>
+
+        <div class="footer-note">
+            made with love · for you, Dad
+        </div>
+    </div>
+
+</body>
+</html>
